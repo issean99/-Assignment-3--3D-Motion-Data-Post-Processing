@@ -1,0 +1,8 @@
+# Treat binary assets/data as binary (no line-ending conversion)
+*.fbx binary
+*.png binary
+*.jpg binary
+*.npy binary
+*.npz binary
+*.pptx binary
+*.dll binary

@@ -1,0 +1,46 @@
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.vs/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---------- Root-level drafts (final deck lives in docs/) ----------
+/*.pptx
+/*.pdf
+
+# ---------- Source video (copyright) ----------
+# Re-download with scripts/p1_create_raw_keypoints.py
+AI_ML_Python_Final/final_project/data/raw_videos/*.mp4
+
+# ---------- Unity generated folders ----------
+AI_ML_Unity_Final/UnityProject/[Ll]ibrary/
+AI_ML_Unity_Final/UnityProject/[Tt]emp/
+AI_ML_Unity_Final/UnityProject/[Oo]bj/
+AI_ML_Unity_Final/UnityProject/[Bb]uild/
+AI_ML_Unity_Final/UnityProject/[Bb]uilds/
+AI_ML_Unity_Final/UnityProject/[Ll]ogs/
+AI_ML_Unity_Final/UnityProject/[Uu]ser[Ss]ettings/
+AI_ML_Unity_Final/UnityProject/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# ---------- Unused heavy assets (not referenced by Scenes/BlazePose.unity) ----------
+# Second Mixamo character (~100MB)
+AI_ML_Unity_Final/UnityProject/Assets/Ch20_*
+# Native retargeting binaries (~200MB), not called from any C# script
+AI_ML_Unity_Final/UnityProject/Assets/Scripts/RetargetingEditor/RetargetingCorePython/
+AI_ML_Unity_Final/UnityProject/Assets/Scripts/RetargetingEditor/RetargetingCorePython.meta
+# Voxelizer demo scenes/shaders (unused; also the longest paths in the repo)
+AI_ML_Unity_Final/UnityProject/Assets/Scripts/DataProcessing/Utility/Voxelizer/Demo/
+AI_ML_Unity_Final/UnityProject/Assets/Scripts/DataProcessing/Utility/Voxelizer/Demo.meta
